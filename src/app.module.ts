@@ -7,6 +7,14 @@ import { PrismaModule } from './prisma/prisma.module';
 import { UserModule } from './user/user.module';
 import { ConfigModule } from '@nestjs/config';
 import { PostModule } from './post/post.module';
+import { ModelsModule } from './models/models.module';
+import { PromptsModule } from './prompts/prompts.module';
+import { ChainsModule } from './chains/chains.module';
+import { AgentsModule } from './agents/agents.module';
+import { MemoryModule } from './memory/memory.module';
+import { RagModule } from './rag/rag.module';
+import { RagpgModule } from './ragpg/ragpg.module';
+import { FunctionCallingModule } from './function-calling/function-calling.module';
 @Module({
   imports: [
     DemoModule,
@@ -18,6 +26,14 @@ import { PostModule } from './post/post.module';
       envFilePath: '.env', // 明确指定 .env 文件路径
     }),
     PostModule,
+    ModelsModule,
+    PromptsModule,
+    ChainsModule,
+    AgentsModule,
+    MemoryModule,
+    RagModule,
+    RagpgModule,
+    FunctionCallingModule,
   ],
   controllers: [AppController],
   providers: [AppService],
